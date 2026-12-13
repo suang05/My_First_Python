@@ -6,7 +6,9 @@ authors = [
     { name = "Chalermchai Trithavronwong", email = "suangphy@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 start-python = "start_python:main"
